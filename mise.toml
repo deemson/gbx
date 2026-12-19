@@ -1,4 +1,4 @@
 [tools]
 golangci-lint = "2.15.0"
 goreleaser = "2.16.0"
-vhs = "0.12.1"
+vhs = "2.0.1"
